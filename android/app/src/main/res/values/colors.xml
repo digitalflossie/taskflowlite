@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#6200EE</color>
-    <color name="colorPrimaryDark">#3700B3</color>
-    <color name="colorAccent">#03DAC5</color>
+    <color name="colorPrimary">#5B4CFF</color>
+    <color name="colorPrimaryDark">#4338CA</color>
+    <color name="colorAccent">#14B8A6</color>
     <color name="white">#FFFFFF</color>
+    <color name="iconBackgroundStart">#5B4CFF</color>
+    <color name="iconBackgroundEnd">#7C3AED</color>
+    <color name="iconCheckGreen">#22C55E</color>
 </resources>
