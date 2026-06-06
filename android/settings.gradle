@@ -1,0 +1,2 @@
+rootProject.name = "TASK_FLOW_NATIVE"
+include ':app'
